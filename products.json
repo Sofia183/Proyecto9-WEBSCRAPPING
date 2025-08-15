@@ -1,0 +1,2318 @@
+{
+  "cervezas_importacion": [
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Vitus 50cl",
+      "price": "2,41 €",
+      "image": "https://beerrepublic.es/3147-home_default/weihenstephan-vitus-50cl.jpg"
+    },
+    {
+      "name": "Saison Dupont 33cl",
+      "price": "2,86 €",
+      "image": "https://beerrepublic.es/2959-home_default/saison-dupont-33cl.jpg"
+    },
+    {
+      "name": "St. Bernardus Tripel 33cl",
+      "price": "2,79 €",
+      "image": "https://beerrepublic.es/3208-home_default/st-bernardus-tripel.jpg"
+    },
+    {
+      "name": "O'hara's Irish Stout 33cl",
+      "price": "1,87 €",
+      "image": "https://beerrepublic.es/3350-home_default/o-haras-irish-stout.jpg"
+    },
+    {
+      "name": "Piraat 33cl",
+      "price": "2,95 €",
+      "image": "https://beerrepublic.es/3512-home_default/piraat.jpg"
+    },
+    {
+      "name": "St. Bernardus Pater 6 33cl",
+      "price": "2,36 €",
+      "image": "https://beerrepublic.es/3204-home_default/st-bernardus-pater-6.jpg"
+    },
+    {
+      "name": "Samuel Smith Taddy Porter 35cl",
+      "price": "3,16 €",
+      "image": "https://beerrepublic.es/3531-home_default/samuel-smith-taddy-porter.jpg"
+    },
+    {
+      "name": "Samichlaus Classic 33cl",
+      "price": "4,59 €",
+      "image": "https://beerrepublic.es/3534-home_default/samichlaus-classic.jpg"
+    },
+    {
+      "name": "La Calavera Walking Coeliacs 33cl",
+      "price": "3,14 €",
+      "image": "https://beerrepublic.es/3579-home_default/la-calavera-walking-coeliacs.jpg"
+    },
+    {
+      "name": "Samichlaus Barrica 75cl",
+      "price": "15,12 €",
+      "image": "https://beerrepublic.es/3530-home_default/samichlaus-barrica-75cl.jpg"
+    },
+    {
+      "name": "Boon Geuze Mariage Parfait 37,5cl",
+      "price": "6,28 €",
+      "image": "https://beerrepublic.es/2269-home_default/boon-geuze-mariage-parfait-375cl.jpg"
+    },
+    {
+      "name": "Gulden Draak Imperial Stout 33cl",
+      "price": "3,29 €",
+      "image": "https://beerrepublic.es/3184-home_default/gulden-draak-imperial-stout-33cl.jpg"
+    },
+    {
+      "name": "Lindemans Oude Gueuze Cuvée René 75cl",
+      "price": "9,85 €",
+      "image": "https://beerrepublic.es/3515-home_default/lindemans-oude-gueuze-cuvee-rene-75cl.jpg"
+    },
+    {
+      "name": "3 Fonteinen Cuvèe Armand & Gaston 75cl",
+      "price": "24,41 €",
+      "image": "https://beerrepublic.es/3516-home_default/3-fonteinen-cuvee-armand-gaston-75cl.jpg"
+    },
+    {
+      "name": "3 Fonteinen Cuvèe Armand & Gaston 37,5cl",
+      "price": "12,19 €",
+      "image": "https://beerrepublic.es/3517-home_default/3-fonteinen-cuvee-armand-gaston-375cl.jpg"
+    },
+    {
+      "name": "St. Bernardus Prior 8 33cl",
+      "price": "2,79 €",
+      "image": "https://beerrepublic.es/3153-home_default/st-bernardus-prior-8.jpg"
+    },
+    {
+      "name": "Dupont Avec Les Bons Voeux 75cl",
+      "price": "8,05 €",
+      "image": "https://beerrepublic.es/3035-home_default/dupont-avec-les-bons-voeux-75cl.jpg"
+    },
+    {
+      "name": "Dupont Avec Les Bons Voeux 37,5cl",
+      "price": "5,42 €",
+      "image": "https://beerrepublic.es/3036-home_default/dupont-avec-bons-voeux-375cl.jpg"
+    },
+    {
+      "name": "De Garre 33 cl",
+      "price": "3,02 €",
+      "image": "https://beerrepublic.es/1983-home_default/de-garre-33-cl.jpg"
+    },
+    {
+      "name": "BrewDog OverWorks Cosmic Crush Cherry Sour 50cl",
+      "price": "9,04 €",
+      "image": "https://beerrepublic.es/2103-home_default/brewdog-overworks-cosmic-crush-cherry-sour-50cl.jpg"
+    },
+    {
+      "name": "Duchesse Chocolate Cherry 33cl",
+      "price": "3,68 €",
+      "image": "https://beerrepublic.es/3468-home_default/duchesse-cherry-chocolate-33cl.jpg"
+    },
+    {
+      "name": "Duchesse De Bourgogne 33cl",
+      "price": "3,41 €",
+      "image": "https://beerrepublic.es/3470-home_default/duchesse-de-bourgogne-33cl.jpg"
+    },
+    {
+      "name": "O'hara's Red 33cl",
+      "price": "1,87 €",
+      "image": "https://beerrepublic.es/3351-home_default/o-haras-red.jpg"
+    },
+    {
+      "name": "Weihenstephan Dunkel 50cl",
+      "price": "2,00 €",
+      "image": "https://beerrepublic.es/3148-home_default/weihenstephan-dunkel.jpg"
+    },
+    {
+      "name": "Leffe Blond 33cl",
+      "price": "1,85 €",
+      "image": "https://beerrepublic.es/3471-home_default/leffe-blond.jpg"
+    },
+    {
+      "name": "Leffe Negra 33cl",
+      "price": "1,85 €",
+      "image": "https://beerrepublic.es/3472-home_default/leffe-negra.jpg"
+    },
+    {
+      "name": "BrewDog OverWorks Brain Dead Biscotti 50cl",
+      "price": "8,16 €",
+      "image": "https://beerrepublic.es/2077-home_default/brewdog-overworks-brain-dead-biscotti-50cl.jpg"
+    },
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Brewdog Hazy Jane botella 33cl",
+      "price": "2,49 €",
+      "image": "https://beerrepublic.es/2566-home_default/brewdog-hazy-jane-botella-33cl.jpg"
+    },
+    {
+      "name": "Kusfollin APA 33cl",
+      "price": "3,48 €",
+      "image": "https://beerrepublic.es/3474-home_default/kusfollin-apa-33cl.jpg"
+    },
+    {
+      "name": "La Chouffee Houblon 75cl",
+      "price": "6,47 €",
+      "image": "https://beerrepublic.es/3477-home_default/chouffe-houblon-75cl.jpg"
+    },
+    {
+      "name": "O'hara's 51 State 33cl",
+      "price": "1,96 €",
+      "image": "https://beerrepublic.es/3483-home_default/o-hara-s-51-state.jpg"
+    },
+    {
+      "name": "Fourchette 75cl",
+      "price": "11,34 €",
+      "image": "https://beerrepublic.es/3193-home_default/fourchette-75cl.jpg"
+    },
+    {
+      "name": "Fourchette 33cl",
+      "price": "2,78 €",
+      "image": "https://beerrepublic.es/3192-home_default/fourchette-33cl.jpg"
+    },
+    {
+      "name": "Weihenstephan Korbinian 50cl",
+      "price": "2,59 €",
+      "image": "https://beerrepublic.es/3146-home_default/weihenstephan-korbinian.jpg"
+    },
+    {
+      "name": "Gulden Draak Smoked 33cl",
+      "price": "3,35 €",
+      "image": "https://beerrepublic.es/3183-home_default/gulden-draak-smoked.jpg"
+    },
+    {
+      "name": "Piraat Magnum 1,5l",
+      "price": "21,41 €",
+      "image": "https://beerrepublic.es/3494-home_default/piraat-magnum-15l.jpg"
+    },
+    {
+      "name": "Gulden Draak Brewmaster 33cl",
+      "price": "3,35 €",
+      "image": "https://beerrepublic.es/3185-home_default/gulden-draak-brewmaster-33cl.jpg"
+    },
+    {
+      "name": "Gulden Draak Brew Master Calvados 75cl",
+      "price": "14,92 €",
+      "image": "https://beerrepublic.es/3187-home_default/gulden-draak-brew-master-calvados-75cl.jpg"
+    },
+    {
+      "name": "Satan Gold 33cl",
+      "price": "3,32 €",
+      "image": "https://beerrepublic.es/3499-home_default/satan-gold-33cl.jpg"
+    },
+    {
+      "name": "Barbar Bok 33cl",
+      "price": "3,34 €",
+      "image": "https://beerrepublic.es/3593-home_default/barbar-bok.jpg"
+    },
+    {
+      "name": "Straffe Hendrik Quadrupel 33cl",
+      "price": "3,64 €",
+      "image": "https://beerrepublic.es/3198-home_default/straffe-hendrik-quadrupel.jpg"
+    },
+    {
+      "name": "La Big Chouffe 2024 1,5L",
+      "price": "20,06 €",
+      "image": "https://beerrepublic.es/2475-home_default/big-chouffe-2024-15l.jpg"
+    },
+    {
+      "name": "Piraat 75cl",
+      "price": "8,43 €",
+      "image": "https://beerrepublic.es/3502-home_default/piraat-75cl.jpg"
+    },
+    {
+      "name": "Gulden Draak 9000 75cl",
+      "price": "9,64 €",
+      "image": "https://beerrepublic.es/3188-home_default/gulden-draak-9000-75cl.jpg"
+    },
+    {
+      "name": "Gulden Draak Classic 75cl",
+      "price": "9,54 €",
+      "image": "https://beerrepublic.es/3189-home_default/gulden-draak-75cl.jpg"
+    },
+    {
+      "name": "La Chouffe Houblon 33cl",
+      "price": "3,19 €",
+      "image": "https://beerrepublic.es/3506-home_default/la-chouffe-houblon-33cl.jpg"
+    },
+    {
+      "name": "Kasteel Bier Negra 33cl",
+      "price": "3,15 €",
+      "image": "https://beerrepublic.es/3508-home_default/kasteel-bier-negra.jpg"
+    },
+    {
+      "name": "Gulden Draak 9000 33cl",
+      "price": "2,84 €",
+      "image": "https://beerrepublic.es/3190-home_default/gulden-draak-9000.jpg"
+    },
+    {
+      "name": "Delirium Tremens 33cl",
+      "price": "2,95 €",
+      "image": "https://beerrepublic.es/3509-home_default/delirium-tremens.jpg"
+    },
+    {
+      "name": "Augustijn Blonde 33cl",
+      "price": "2,44 €",
+      "image": "https://beerrepublic.es/3511-home_default/augustijn-blonde.jpg"
+    },
+    {
+      "name": "Kwak 33cl",
+      "price": "3,16 €",
+      "image": "https://beerrepublic.es/1734-home_default/kwak.jpg"
+    },
+    {
+      "name": "Gulden Draak 33cl",
+      "price": "2,84 €",
+      "image": "https://beerrepublic.es/3191-home_default/gulden-draak-33cl.jpg"
+    },
+    {
+      "name": "Gulden Draak Brewmaster 75cl Barrel Aged",
+      "price": "13,97 €",
+      "image": "https://beerrepublic.es/3182-home_default/gulden-draak-brewmaster-75cl-barrel-aged.jpg"
+    },
+    {
+      "name": "Erdinger Urweisse 50cl",
+      "price": "1,99 €",
+      "image": "https://beerrepublic.es/3537-home_default/erdinger-urweisse-50cl.jpg"
+    },
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Chimay Cinq Cents 75cl",
+      "price": "7,06 €",
+      "image": "https://beerrepublic.es/3139-home_default/chimay-cinq-cents-75cl.jpg"
+    },
+    {
+      "name": "Chimay Premier 1,5l",
+      "price": "26,33 €",
+      "image": "https://beerrepublic.es/3132-home_default/chimay-premier-15l.jpg"
+    },
+    {
+      "name": "Chimay Premier 75cl",
+      "price": "6,64 €",
+      "image": "https://beerrepublic.es/3137-home_default/chimay-premier-75cl.jpg"
+    },
+    {
+      "name": "Chimay Première 75cl en tubo metálico",
+      "price": "8,99 €",
+      "image": "https://beerrepublic.es/3129-home_default/chimay-premiere-75cl-en-tubo-metalico.jpg"
+    },
+    {
+      "name": "Chimay Première 75cl en tubo metálico y con copa",
+      "price": "12,99 €",
+      "image": "https://beerrepublic.es/3127-home_default/chimay-premiere-75cl-en-tubo-metalico-y-con-copa.jpg"
+    },
+    {
+      "name": "Trappistes Rochefort 10 33cl",
+      "price": "4,40 €",
+      "image": "https://beerrepublic.es/3178-home_default/trappiste-rochefort-10.jpg"
+    },
+    {
+      "name": "Trappistes Rochefort 6 33cl",
+      "price": "2,86 €",
+      "image": "https://beerrepublic.es/3180-home_default/trappiste-rochefort-6.jpg"
+    },
+    {
+      "name": "Trappistes Rochefort 8 33cl",
+      "price": "3,39 €",
+      "image": "https://beerrepublic.es/3179-home_default/trappistes-rochefort-8-33cl.jpg"
+    },
+    {
+      "name": "Westmalle Dubbel 33cl",
+      "price": "2,56 €",
+      "image": "https://beerrepublic.es/3176-home_default/westmalle-dubbel-33cl.jpg"
+    },
+    {
+      "name": "Westmalle Dubbel 75cl",
+      "price": "7,25 €",
+      "image": "https://beerrepublic.es/2522-home_default/westmalle-dubbel-75cl.jpg"
+    },
+    {
+      "name": "Westmalle Tripel 75cl",
+      "price": "9,02 €",
+      "image": "https://beerrepublic.es/3173-home_default/westmalle-tripel-75cl.jpg"
+    },
+    {
+      "name": "St. Bernardus Christmas 33cl",
+      "price": "3,36 €",
+      "image": "https://beerrepublic.es/2222-home_default/st-bernardus-christmas.jpg"
+    },
+    {
+      "name": "St. Bernardus Christmas Ale 75cl",
+      "price": "8,86 €",
+      "image": "https://beerrepublic.es/2221-home_default/st-bernardus-christmas-ale-75cl.jpg"
+    },
+    {
+      "name": "St. Bernardus Witbier 33cl",
+      "price": "2,41 €",
+      "image": "https://beerrepublic.es/3210-home_default/st-bernardus-witbier.jpg"
+    },
+    {
+      "name": "Chimay Gran Reserva Oak Barrel Aged 2021 37,5cl",
+      "price": "13,43 €",
+      "image": "https://beerrepublic.es/3535-home_default/chimay-gran-reserva-oak-barrel-aged-2021-375cl.jpg"
+    },
+    {
+      "name": "Chimay Grande Réserve 75cl",
+      "price": "7,86 €",
+      "image": "https://beerrepublic.es/3138-home_default/chimay-gran-reserva-75cl.jpg"
+    },
+    {
+      "name": "Chimay Grande Réserve 75cl en tubo metálico",
+      "price": "9,99 €",
+      "image": "https://beerrepublic.es/3135-home_default/chimay-grande-reserve-75cl-en-tubo-metalico.jpg"
+    },
+    {
+      "name": "Chimay Grande Réserve 75cl en tubo metálico y con copa",
+      "price": "14,99 €",
+      "image": "https://beerrepublic.es/3125-home_default/chimay-grande-reserve-75cl-en-tubo-metalico-y-con-copa.jpg"
+    },
+    {
+      "name": "Chimay Jeroboam 3L",
+      "price": "65,01 €",
+      "image": "https://beerrepublic.es/3136-home_default/chimay-jeroboam-3l.jpg"
+    },
+    {
+      "name": "Chimay Magnum Gran Reserva 1,5l",
+      "price": "26,33 €",
+      "image": "https://beerrepublic.es/3134-home_default/chimay-magnum-gran-reserva-15l.jpg"
+    },
+    {
+      "name": "Chimay Magnum Cinq Cents 1,5l",
+      "price": "26,33 €",
+      "image": "https://beerrepublic.es/3133-home_default/chimay-magnum-cinq-cents.jpg"
+    },
+    {
+      "name": "Chimay Reserva Whisky 75cl",
+      "price": "25,72 €",
+      "image": "https://beerrepublic.es/3388-home_default/chimay-reserva-whisky-75cl.jpg"
+    },
+    {
+      "name": "BrewDog Everyday Anarchy 33cl",
+      "price": "10,45 €",
+      "image": "https://beerrepublic.es/2028-home_default/brewdog-everyday-anarchy-33cl.jpg"
+    },
+    {
+      "name": "BrewDog Ship Wreck 33cl",
+      "price": "8,41 €",
+      "image": "https://beerrepublic.es/2070-home_default/brewdog-ship-wreck-33cl.jpg"
+    },
+    {
+      "name": "Duvel Magnum 1,5L",
+      "price": "20,34 €",
+      "image": "https://beerrepublic.es/3033-home_default/duvel-magnum-1500cl.jpg"
+    },
+    {
+      "name": "Duvel B.A.R. Kentucky Bourbon 75cl",
+      "price": "42,55 €",
+      "image": "https://beerrepublic.es/3018-home_default/duvel-ba-kentuky-bourbon-75cl.jpg"
+    },
+    {
+      "name": "Samichlaus Barrica 33cl",
+      "price": "6,00 €",
+      "image": "https://beerrepublic.es/2985-home_default/samichlaus-barrica-33cl.jpg"
+    },
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "La Chouffe Nice 75cl",
+      "price": "8,03 €",
+      "image": "https://beerrepublic.es/2982-home_default/la-chouffe-nice-75cl.jpg"
+    },
+    {
+      "name": "Zundert 8",
+      "price": "4,54 €",
+      "image": "https://beerrepublic.es/3003-home_default/zundert-8.jpg"
+    },
+    {
+      "name": "Zundert 10",
+      "price": "4,96 €",
+      "image": "https://beerrepublic.es/3002-home_default/zundert-10.jpg"
+    },
+    {
+      "name": "Moinette Brune 33cl",
+      "price": "3,34 €",
+      "image": "https://beerrepublic.es/2902-home_default/moinette-brune-33cl.jpg"
+    },
+    {
+      "name": "Moinette Blonde 33cl",
+      "price": "3,34 €",
+      "image": "https://beerrepublic.es/2901-home_default/moinette-blonde-33cl.jpg"
+    },
+    {
+      "name": "Chimay Gran Reserva Oak Barrel Aged 2020 75cl",
+      "price": "25,72 €",
+      "image": "https://beerrepublic.es/2870-home_default/chimay-gran-reserva-oak-barrel-aged-2020-75cl.jpg"
+    },
+    {
+      "name": "Cantillon Rosse Cambrinus 37,5cl",
+      "price": "11,21 €",
+      "image": "https://beerrepublic.es/3060-home_default/cantillon-rosse-cambrinus-375cl.jpg"
+    },
+    {
+      "name": "Saison Dupont Bio 33cl",
+      "price": "3,04 €",
+      "image": "https://beerrepublic.es/2930-home_default/saison-dupont-bio-33cl.jpg"
+    },
+    {
+      "name": "La Chouffe Cherry 33cl",
+      "price": "3,20 €",
+      "image": "https://beerrepublic.es/2448-home_default/la-chouffe-cherry-33cl.jpg"
+    },
+    {
+      "name": "Westmalle Tripel 33cl",
+      "price": "3,08 €",
+      "image": "https://beerrepublic.es/3175-home_default/westmalle-tripel-33cl.jpg"
+    },
+    {
+      "name": "Judas 33cl",
+      "price": "2,46 €",
+      "image": "https://beerrepublic.es/3690-home_default/judas-33cl.jpg"
+    },
+    {
+      "name": "Chimay 150 33cl",
+      "price": "3,60 €",
+      "image": "https://beerrepublic.es/3131-home_default/chimay-150-33cl.jpg"
+    },
+    {
+      "name": "Chimay Azul 33cl",
+      "price": "3,32 €",
+      "image": "https://beerrepublic.es/3143-home_default/chimay-azul-33cl.jpg"
+    },
+    {
+      "name": "Weihenstephan Hefeweissbier 50cl",
+      "price": "2,03 €",
+      "image": "https://beerrepublic.es/2679-home_default/weihenstephan-hefeweissbier-50cl.jpg"
+    },
+    {
+      "name": "Chimay Roja 33cl",
+      "price": "2,96 €",
+      "image": "https://beerrepublic.es/3141-home_default/chimay-roja-33cl.jpg"
+    },
+    {
+      "name": "Duvel 33cl",
+      "price": "2,92 €",
+      "image": "https://beerrepublic.es/3514-home_default/duvel-33cl.jpg"
+    },
+    {
+      "name": "Tripel Karmeliet 75cl",
+      "price": "8,67 €",
+      "image": "https://beerrepublic.es/3464-home_default/tripel-karmeliet-75cl.jpg"
+    },
+    {
+      "name": "Brugse Zot Dubbel 33cl",
+      "price": "3,04 €",
+      "image": "https://beerrepublic.es/3500-home_default/brugse-zot-dubbel.jpg"
+    },
+    {
+      "name": "Straffe Hendrik Tripel 33cl",
+      "price": "3,45 €",
+      "image": "https://beerrepublic.es/3197-home_default/straffe-hendrik-tripel.jpg"
+    },
+    {
+      "name": "Weihenstephan Hefeweissbier Sin Alcohol 50cl",
+      "price": "1,99 €",
+      "image": "https://beerrepublic.es/3145-home_default/weihenstephan-hefeweissbier-sin-alcohol-50cl.jpg"
+    },
+    {
+      "name": "Club Mate 33cl",
+      "price": "1,80 €",
+      "image": "https://beerrepublic.es/3488-home_default/club-mate-33cl.jpg"
+    },
+    {
+      "name": "Sierra Nevada Atomic Torpedo 50cl",
+      "price": "5,76 €",
+      "image": "https://beerrepublic.es/2306-home_default/sierra-nevada-atomic-torpedo-50cl.jpg"
+    },
+    {
+      "name": "Cantillon Gueuze BIO 37,5cl",
+      "price": "8,29 €",
+      "image": "https://beerrepublic.es/2494-home_default/cantillon-gueuze-bio.jpg"
+    },
+    {
+      "name": "Cantillon Kriek BIO 37,5cl",
+      "price": "10,92 €",
+      "image": "https://beerrepublic.es/3846-home_default/cantillon-kriek-bio-375cl.jpg"
+    },
+    {
+      "name": "Gulden Draak Fire 33cl",
+      "price": "3,29 €",
+      "image": "https://beerrepublic.es/3855-home_default/gulden-draak-fire-33cl.jpg"
+    },
+    {
+      "name": "Deya Tasting news Pack + 2 Vasos 0,25 de regalo",
+      "price": "42,21 €",
+      "image": "https://beerrepublic.es/3812-home_default/deya-tasting-news-pack-2-vasos-25cl-de-regalo.jpg"
+    },
+    {
+      "name": "Deya Rue de Soda 50cl",
+      "price": "7,28 €",
+      "image": "https://beerrepublic.es/3802-home_default/deya-rue-de-soda.jpg"
+    },
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Moor Smoked Lager",
+      "price": "4,08 €",
+      "image": "https://beerrepublic.es/3783-home_default/moor-smoked-lager.jpg"
+    },
+    {
+      "name": "Moor Dark Mild",
+      "price": "4,08 €",
+      "image": "https://beerrepublic.es/3777-home_default/moor-dark-mild.jpg"
+    },
+    {
+      "name": "Moor Stout",
+      "price": "4,38 €",
+      "image": "https://beerrepublic.es/3775-home_default/moor-stout.jpg"
+    },
+    {
+      "name": "Moor Resonance",
+      "price": "4,08 €",
+      "image": "https://beerrepublic.es/3773-home_default/moor-resonance.jpg"
+    },
+    {
+      "name": "Moor Lager Kellerbier",
+      "price": "4,08 €",
+      "image": "https://beerrepublic.es/3769-home_default/moor-lager-kellerbier.jpg"
+    },
+    {
+      "name": "Moor Ilumination",
+      "price": "4,08 €",
+      "image": "https://beerrepublic.es/3767-home_default/moor-ilumination.jpg"
+    },
+    {
+      "name": "Moor Distortion",
+      "price": "4,38 €",
+      "image": "https://beerrepublic.es/3763-home_default/moor-distortion.jpg"
+    },
+    {
+      "name": "Moor Bitter",
+      "price": "4,08 €",
+      "image": "https://beerrepublic.es/3761-home_default/moor-bitter.jpg"
+    },
+    {
+      "name": "Thornbridge Lord Marples 50cl",
+      "price": "3,98 €",
+      "image": "https://beerrepublic.es/3730-home_default/thornbridge-lord-marples-50cl.jpg"
+    },
+    {
+      "name": "Northern Monk Eternal 33cl",
+      "price": "2,96 €",
+      "image": "https://beerrepublic.es/3617-home_default/northern-monk-eternal-33cl.jpg"
+    },
+    {
+      "name": "Northern Monk Billelis 42.05 Golden Axis",
+      "price": "6,55 €",
+      "image": "https://beerrepublic.es/3705-home_default/northern-monk-billelis-4205-golden-axis.jpg"
+    },
+    {
+      "name": "Pack BrewDog Ship Wreck + Camiseta regalo",
+      "price": "16,82 €",
+      "image": "https://beerrepublic.es/3448-home_default/pack-brewdog-ship-wreck.jpg"
+    },
+    {
+      "name": "Pack BrewDog Everyday Anarchy + Camiseta regalo",
+      "price": "20,90 €",
+      "image": "https://beerrepublic.es/3447-home_default/pack-brewdog-everyday-anarchy.jpg"
+    },
+    {
+      "name": "Andechs Alcohol Free 50cl",
+      "price": "2,52 €",
+      "image": "https://beerrepublic.es/3416-home_default/andechs-alcohol-free-50cl.jpg"
+    },
+    {
+      "name": "O'hara's Irish Nitro Stout 44cl",
+      "price": "2,51 €",
+      "image": "https://beerrepublic.es/3347-home_default/o-hara-s-irish-nitro-stout-44cl.jpg"
+    },
+    {
+      "name": "Samuel Smith Yorkshire Stingo 55cl",
+      "price": "5,70 €",
+      "image": "https://beerrepublic.es/3049-home_default/samuel-smith-yorkshire-stingo-55cl.jpg"
+    },
+    {
+      "name": "Samuel Smith Winter Welcome 55cl",
+      "price": "4,78 €",
+      "image": "https://beerrepublic.es/3088-home_default/samuel-smith-winter-welcome-55cl.jpg"
+    },
+    {
+      "name": "Pack Moore Core Range 44cl",
+      "price": "25,04 €",
+      "image": "https://beerrepublic.es/3787-home_default/pack-moore-core-range-44cl.jpg"
+    },
+    {
+      "name": "De Ranke Pére Noël 33cl",
+      "price": "3,11 €",
+      "image": "https://beerrepublic.es/2065-home_default/de-ranke-pere-noel-33cl.jpg"
+    },
+    {
+      "name": "Brewdog Punk IPA Alcohol Free 33cl",
+      "price": "2,38 €",
+      "image": "https://beerrepublic.es/3827-home_default/brewdog-punk-af-sin-alcohol.jpg"
+    },
+    {
+      "name": "Hoegaarden Blanc 33cl",
+      "price": "1,58 €",
+      "image": "https://beerrepublic.es/3527-home_default/hoegaarden-blanc-33cl.jpg"
+    },
+    {
+      "name": "Trappistes Rochefort Triple Extra 33cl",
+      "price": "3,07 €",
+      "image": "https://beerrepublic.es/3177-home_default/trappistes-rochefort-triple-extra-33cl.jpg"
+    },
+    {
+      "name": "Duvel 666 33cl",
+      "price": "2,60 €",
+      "image": "https://beerrepublic.es/3646-home_default/duvel-666-33cl.jpg"
+    },
+    {
+      "name": "Northern Monk Hideen Mothers",
+      "price": "3,66 €",
+      "image": "https://beerrepublic.es/3893-home_default/northern-monk-hideen-mothers.jpg"
+    },
+    {
+      "name": "Northern Monk Heathen Club",
+      "price": "3,84 €",
+      "image": "https://beerrepublic.es/3896-home_default/northern-monk-heathen-club.jpg"
+    },
+    {
+      "name": "Boon Oude Geuze 37,5cl",
+      "price": "5,02 €",
+      "image": "https://beerrepublic.es/2275-home_default/boon-oude-geuze-375cl.jpg"
+    },
+    {
+      "name": "Piraat Triple Hop 33cl",
+      "price": "1,56 €",
+      "image": "https://beerrepublic.es/3476-home_default/piraat-triple-hop.jpg"
+    },
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Winterfestbier 50cl",
+      "price": "1,78 €",
+      "image": "https://beerrepublic.es/2073-home_default/weihenstephan-winterfestbier-50cl.jpg"
+    },
+    {
+      "name": "Pack De Garre caja 24x33cl + De Garre Cuvé Prestige 75cl de regalo",
+      "price": "68,86 €",
+      "image": "https://beerrepublic.es/3414-home_default/de-garre-pack-caja-24x33cl-de-garre-cuve-prestige-75cl-de-regalo.jpg"
+    },
+    {
+      "name": "Orval 33cl",
+      "price": "3,08 €",
+      "image": "https://beerrepublic.es/3157-home_default/orval-33cl.jpg"
+    },
+    {
+      "name": "Tripel Karmeliet 33cl",
+      "price": "3,22 €",
+      "image": "https://beerrepublic.es/3465-home_default/tripel-karmeliet-33cl.jpg"
+    },
+    {
+      "name": "Pack Northern Monk Faith + Vaso pinta de regalo",
+      "price": "25,02 €",
+      "image": "https://beerrepublic.es/3904-home_default/pack-northern-monk-faith-vaso-pinta-de-regalo.jpg"
+    },
+    {
+      "name": "Samuel Smith India Ale IPA 35cl",
+      "price": "3,17 €",
+      "image": "https://beerrepublic.es/3460-home_default/samuel-smith-ipa.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Budejovicky Budvar Caja 24x33cl Botella",
+      "price": "27,76 €",
+      "image": "https://beerrepublic.es/3303-home_default/budejovicky-budvar-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Tynt Meadow Blonde",
+      "price": "4,89 €",
+      "image": "https://beerrepublic.es/3232-home_default/tynt-meadow-blonde.jpg"
+    },
+    {
+      "name": "Pack Trappistes Rochefort",
+      "price": "18,72 €",
+      "image": "https://beerrepublic.es/3250-home_default/pack-rochefort.jpg"
+    },
+    {
+      "name": "Franziskaner Dunkel 50cl",
+      "price": "1,87 €",
+      "image": "https://beerrepublic.es/3217-home_default/franziskaner-dunkel-50cl.jpg"
+    },
+    {
+      "name": "Pack Chimay Trilogie 33cl",
+      "price": "13,29 €",
+      "image": "https://beerrepublic.es/3213-home_default/chimay-trilologie-33cl.jpg"
+    },
+    {
+      "name": "Duchesse De Bourgogne 75cl",
+      "price": "11,62 €",
+      "image": "https://beerrepublic.es/3014-home_default/duchesse-de-bourgogne-75cl.jpg"
+    },
+    {
+      "name": "Weihenstephan Dunkel Caja 20x50cl",
+      "price": "38,00 €",
+      "image": "https://beerrepublic.es/2957-home_default/weihenstephan-dunkel-caja-20x50cl.jpg"
+    },
+    {
+      "name": "Monk's Stout 33cl",
+      "price": "2,88 €",
+      "image": "https://beerrepublic.es/2920-home_default/monks-stout.jpg"
+    },
+    {
+      "name": "Moinette Bio 33cl",
+      "price": "3,67 €",
+      "image": "https://beerrepublic.es/2916-home_default/moinette-bio.jpg"
+    },
+    {
+      "name": "Saison Dupont Dry Hop 33cl",
+      "price": "3,13 €",
+      "image": "https://beerrepublic.es/2903-home_default/saison-dupont-dry-hop-33cl.jpg"
+    },
+    {
+      "name": "Tongerlo Blond",
+      "price": "2,48 €",
+      "image": "https://beerrepublic.es/2849-home_default/tongerlo-blond.jpg"
+    },
+    {
+      "name": "Lindemans Oude Gueuze Pure 75cl",
+      "price": "21,23 €",
+      "image": "https://beerrepublic.es/2782-home_default/lindemans-oude-gueuze-pure-75cl.jpg"
+    },
+    {
+      "name": "Pack iniciación Cervezas",
+      "price": "13,83 €",
+      "image": "https://beerrepublic.es/3086-home_default/pack-iniciacion-origins.jpg"
+    },
+    {
+      "name": "Weihenstephan Hefeweissbier Caja 20x50cl",
+      "price": "39,50 €",
+      "image": "https://beerrepublic.es/2683-home_default/weihenstephan-hefeweissbier-caja-20x50cl.jpg"
+    },
+    {
+      "name": "Boon Kriek Mariage Parfait 37,5cl",
+      "price": "8,09 €",
+      "image": "https://beerrepublic.es/2273-home_default/boon-kriek-mariage-parfait-375cl.jpg"
+    },
+    {
+      "name": "Chimay Cinq Cents 33cl",
+      "price": "3,04 €",
+      "image": "https://beerrepublic.es/3142-home_default/chimay-cinq-cents-33cl.jpg"
+    },
+    {
+      "name": "Pack Northern Monk Faith Series + Vaso pinta de regalo",
+      "price": "24,56 €",
+      "image": "https://beerrepublic.es/3902-home_default/pack-northern-monk-faith-series-vaso-pinta-de-regalo.jpg"
+    },
+    {
+      "name": "Northern Monk Sun, Sea & Juice",
+      "price": "4,55 €",
+      "image": "https://beerrepublic.es/3891-home_default/northern-monk-sun-sea-juice.jpg"
+    },
+    {
+      "name": "Northern Monk Mango Lassi Heathen",
+      "price": "5,83 €",
+      "image": "https://beerrepublic.es/3887-home_default/northern-monk-mango-lassi-heathen.jpg"
+    },
+    {
+      "name": "Northern Monk Faith Futures Tank Petrol",
+      "price": "5,88 €",
+      "image": "https://beerrepublic.es/3885-home_default/northern-monk-faith-futures-tank-petrol.jpg"
+    },
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Andechs Weissbier 50cl",
+      "price": "2,67 €",
+      "image": "https://beerrepublic.es/3849-home_default/andechs-weissbier-50cl.jpg"
+    },
+    {
+      "name": "Deya Into the Haze 50cl",
+      "price": "7,97 €",
+      "image": "https://beerrepublic.es/3799-home_default/deya-into-the-haze.jpg"
+    },
+    {
+      "name": "Deya Visual Ear 50cl",
+      "price": "9,14 €",
+      "image": "https://beerrepublic.es/3798-home_default/deya-visual-ear.jpg"
+    },
+    {
+      "name": "Deya My Phone on Snooze 50cl",
+      "price": "9,05 €",
+      "image": "https://beerrepublic.es/3803-home_default/deya-my-phone-on-snooze.jpg"
+    },
+    {
+      "name": "Moor Live IPA",
+      "price": "4,38 €",
+      "image": "https://beerrepublic.es/3771-home_default/moor-live-ipa.jpg"
+    },
+    {
+      "name": "Pack Thornbridge Jaipur & Green Mountain 33cl + Copa de regalo",
+      "price": "17,85 €",
+      "image": "https://beerrepublic.es/3746-home_default/pack-thornbridge-jaipur-y-green-mountain-33cl-vaso-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Thornbridge + Vaso de regalo y posavasos",
+      "price": "23,60 €",
+      "image": "https://beerrepublic.es/3749-home_default/pack-thornbridge-vaso-de-regalo-y-posavasos.jpg"
+    },
+    {
+      "name": "Pack 6 Thornbridge Jaipur 33cl + Copa de regalo",
+      "price": "17,46 €",
+      "image": "https://beerrepublic.es/3748-home_default/pack-6-thornbridge-jaipur-33cl-vaso-de-regalo.jpg"
+    },
+    {
+      "name": "Thornbridge Jaipur 33cl",
+      "price": "2,91 €",
+      "image": "https://beerrepublic.es/3753-home_default/thornbridge-jaipur-33cl.jpg"
+    },
+    {
+      "name": "Thornbridge Green Mountain",
+      "price": "3,04 €",
+      "image": "https://beerrepublic.es/3734-home_default/thornbridge-green-mountain-33cl.jpg"
+    },
+    {
+      "name": "Thornbridge Cocoa Wonderland",
+      "price": "4,17 €",
+      "image": "https://beerrepublic.es/3732-home_default/thornbridge-cocoa-wonderland.jpg"
+    },
+    {
+      "name": "Thornbridge Everybody Good Time",
+      "price": "4,81 €",
+      "image": "https://beerrepublic.es/3728-home_default/thornbridge-everybody-good-time.jpg"
+    },
+    {
+      "name": "Thornbridge DDH Jaipur",
+      "price": "5,24 €",
+      "image": "https://beerrepublic.es/3735-home_default/thornbridge-ddh-jaipur.jpg"
+    },
+    {
+      "name": "Thornbridge DDH Halcyon",
+      "price": "4,92 €",
+      "image": "https://beerrepublic.es/3720-home_default/thornbridge-ddh-halcyon.jpg"
+    },
+    {
+      "name": "Northern Monk Northern Star 33cl",
+      "price": "2,96 €",
+      "image": "https://beerrepublic.es/3622-home_default/northern-monk-northern-star-33cl.jpg"
+    },
+    {
+      "name": "Northern Monk Transient",
+      "price": "5,51 €",
+      "image": "https://beerrepublic.es/3615-home_default/northern-monk-transient.jpg"
+    },
+    {
+      "name": "Northern Monk Stacks Pancake",
+      "price": "4,12 €",
+      "image": "https://beerrepublic.es/3647-home_default/northern-monk-stacks-pancake.jpg"
+    },
+    {
+      "name": "Northern Monk Heathen",
+      "price": "5,19 €",
+      "image": "https://beerrepublic.es/3609-home_default/northern-monk-heathen.jpg"
+    },
+    {
+      "name": "Northern Monk Heathen Heartbreak",
+      "price": "5,22 €",
+      "image": "https://beerrepublic.es/3607-home_default/northern-monk-heathen-heartbreak.jpg"
+    },
+    {
+      "name": "Northern Monk Faith",
+      "price": "4,17 €",
+      "image": "https://beerrepublic.es/3605-home_default/northern-monk-faith.jpg"
+    },
+    {
+      "name": "Northern Monk Faith in Futures Smug",
+      "price": "4,68 €",
+      "image": "https://beerrepublic.es/3603-home_default/northern-monk-faith-in-futures-smug.jpg"
+    },
+    {
+      "name": "Northern Monk Faith in Futures Lucy",
+      "price": "5,88 €",
+      "image": "https://beerrepublic.es/3601-home_default/northern-monk-faith-in-futures-lucy.jpg"
+    },
+    {
+      "name": "Andechs Doppelbock 50cl",
+      "price": "2,94 €",
+      "image": "https://beerrepublic.es/3420-home_default/andechs-doppelbock-50cl.jpg"
+    },
+    {
+      "name": "Andechs Bergbock 50cl",
+      "price": "2,94 €",
+      "image": "https://beerrepublic.es/3418-home_default/andechs-bergbock-50cl.jpg"
+    },
+    {
+      "name": "Delirium Nocturnum 33cl",
+      "price": "2,99 €",
+      "image": "https://beerrepublic.es/3510-home_default/delirium-nocturnum.jpg"
+    },
+    {
+      "name": "La Chouffe 75cl",
+      "price": "5,66 €",
+      "image": "https://beerrepublic.es/3503-home_default/la-chouffe-75cl.jpg"
+    },
+    {
+      "name": "BrewDog Wingman 33cl",
+      "price": "2,08 €",
+      "image": "https://beerrepublic.es/2545-home_default/brewdog-wingman-33cl.jpg"
+    },
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Northern Monk Galactic Matter",
+      "price": "4,77 €",
+      "image": "https://beerrepublic.es/3921-home_default/northern-monk-galactic-matter.jpg"
+    },
+    {
+      "name": "Northern Monk PP 42.06 Regal Serenity",
+      "price": "6,67 €",
+      "image": "https://beerrepublic.es/3924-home_default/northern-monk-pp-4206-regal-serenity.jpg"
+    },
+    {
+      "name": "BrewDog Elvis Juice 33cl",
+      "price": "2,66 €",
+      "image": "https://beerrepublic.es/3925-home_default/brewdog-elvis-juice.jpg"
+    },
+    {
+      "name": "Brewdog Wingman Caja 12x33cl Botella",
+      "price": "23,71 €",
+      "image": "https://beerrepublic.es/3497-home_default/brewdog-wingman-caja-12x33cl-botella.jpg"
+    },
+    {
+      "name": "HB Weisse 50cl",
+      "price": "1,79 €",
+      "image": "https://beerrepublic.es/3149-home_default/hb-weisse-50cl.jpg"
+    },
+    {
+      "name": "Guinness Export 33cl",
+      "price": "3,78 €",
+      "image": "https://beerrepublic.es/3348-home_default/guinness-export.jpg"
+    },
+    {
+      "name": "Satan Red 33cl",
+      "price": "3,32 €",
+      "image": "https://beerrepublic.es/3504-home_default/satan-red.jpg"
+    },
+    {
+      "name": "Quilmes 33cl",
+      "price": "0,93 €",
+      "image": "https://beerrepublic.es/3461-home_default/quilmes-33cl.jpg"
+    },
+    {
+      "name": "Krombacher 0,0 33cl",
+      "price": "1,20 €",
+      "image": "https://beerrepublic.es/3492-home_default/krombacher-sin-alcohol-33cl.jpg"
+    },
+    {
+      "name": "Krombacher Pils 33cl",
+      "price": "1,19 €",
+      "image": "https://beerrepublic.es/3871-home_default/krombacher-pils-33cl.jpg"
+    },
+    {
+      "name": "Pilsner Urquell 33cl",
+      "price": "1,90 €",
+      "image": "https://beerrepublic.es/3491-home_default/pilsner-urquell.jpg"
+    },
+    {
+      "name": "Budweiser 33cl",
+      "price": "1,25 €",
+      "image": "https://beerrepublic.es/3490-home_default/budweiser-33cl.jpg"
+    },
+    {
+      "name": "Stella Artois 33cl",
+      "price": "1,69 €",
+      "image": "https://beerrepublic.es/3489-home_default/stella-artois.jpg"
+    },
+    {
+      "name": "Negra Modelo 33cl",
+      "price": "1,69 €",
+      "image": "https://beerrepublic.es/3486-home_default/negra-modelo.jpg"
+    },
+    {
+      "name": "HB Original 33cl",
+      "price": "1,58 €",
+      "image": "https://beerrepublic.es/3387-home_default/hb-original-33cl.jpg"
+    },
+    {
+      "name": "Budejovicky Budvar 33cl",
+      "price": "1,49 €",
+      "image": "https://beerrepublic.es/3249-home_default/budejovicky-budvar.jpg"
+    },
+    {
+      "name": "Einsiedler Hell 33cl",
+      "price": "1,49 €",
+      "image": "https://beerrepublic.es/3526-home_default/einsiedler-hell-33cl.jpg"
+    },
+    {
+      "name": "Asahi Super Dry",
+      "price": "1,56 €",
+      "image": "https://beerrepublic.es/3627-home_default/asahi-super-dry.jpg"
+    },
+    {
+      "name": "Weihenstephan Pils",
+      "price": "1,82 €",
+      "image": "https://beerrepublic.es/2422-home_default/weihenstephan-pils.jpg"
+    },
+    {
+      "name": "Hofbräuhaus Helles Lager 50cl",
+      "price": "1,65 €",
+      "image": "https://beerrepublic.es/3228-home_default/hofbraeuhaus-helles-lager-50cl.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack Krombacher Pils Caja 24x33cl + Gorra y Bolsa de playa de regalo",
+      "price": "23,56 €",
+      "image": "https://beerrepublic.es/3952-home_default/pack-krombacher-pils-caja-24x33cl-gorra-y-bolsa-de-playa-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Andechs Spezial Hell 50cl",
+      "price": "2,72 €",
+      "image": "https://beerrepublic.es/3422-home_default/andechs-special-hell-50cl.jpg"
+    },
+    {
+      "name": "St. Bernardus Kombine",
+      "price": "2,52 €",
+      "image": "https://beerrepublic.es/3711-home_default/st-bernardus-kombine.jpg"
+    },
+    {
+      "name": "Thornbridge Lukas 33cl",
+      "price": "2,49 €",
+      "image": "https://beerrepublic.es/3750-home_default/thornbridge-lukas-33cl.jpg"
+    },
+    {
+      "name": "Deya Tappy 50cl",
+      "price": "6,43 €",
+      "image": "https://beerrepublic.es/3800-home_default/deya-tappy.jpg"
+    }
+  ],
+  "merchandising": [
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Placa Franziskaner",
+      "price": "10,40 €",
+      "image": "https://beerrepublic.es/89-home_default/placa-franziskaner.jpg"
+    },
+    {
+      "name": "Growler Stone 1l",
+      "price": "13,35 €",
+      "image": "https://beerrepublic.es/157-home_default/growler-stone-1l.jpg"
+    },
+    {
+      "name": "Growler Stone 2l",
+      "price": "18,90 €",
+      "image": "https://beerrepublic.es/154-home_default/growler-stone-2l.jpg"
+    },
+    {
+      "name": "Growler Brewdog 1l",
+      "price": "18,65 €",
+      "image": "https://beerrepublic.es/152-home_default/growler-brewdog-1l.jpg"
+    },
+    {
+      "name": "Copa Stella Artois 25cl",
+      "price": "2,70 €",
+      "image": "https://beerrepublic.es/141-home_default/copa-stella-artois.jpg"
+    },
+    {
+      "name": "Copa Omer 33cl",
+      "price": "4,15 €",
+      "image": "https://beerrepublic.es/134-home_default/copa-omer.jpg"
+    },
+    {
+      "name": "Vaso Hoegaarden 30cl",
+      "price": "3,65 €",
+      "image": "https://beerrepublic.es/115-home_default/vaso-hoegaarden.jpg"
+    },
+    {
+      "name": "Vaso Franziskaner 33cl",
+      "price": "2,10 €",
+      "image": "https://beerrepublic.es/110-home_default/franziskaner-03l.jpg"
+    },
+    {
+      "name": "Copa Baladin 33cl",
+      "price": "5,80 €",
+      "image": "https://beerrepublic.es/108-home_default/copa-baladin-.jpg"
+    },
+    {
+      "name": "Placa Löwenbräu",
+      "price": "10,40 €",
+      "image": "https://beerrepublic.es/95-home_default/placa-loewenbraeu.jpg"
+    },
+    {
+      "name": "Placa Duvel",
+      "price": "12,45 €",
+      "image": "https://beerrepublic.es/87-home_default/placa-duvel.jpg"
+    },
+    {
+      "name": "Placa Corona",
+      "price": "10,40 €",
+      "image": "https://beerrepublic.es/85-home_default/placa-corona.jpg"
+    },
+    {
+      "name": "Placa Budweiser",
+      "price": "10,40 €",
+      "image": "https://beerrepublic.es/84-home_default/placa-budweiser.jpg"
+    },
+    {
+      "name": "Abridor Pilsner Urquell",
+      "price": "3,00 €",
+      "image": "https://beerrepublic.es/441-home_default/abridor-pilsner-urquell-2.jpg"
+    },
+    {
+      "name": "Gorra Duvel",
+      "price": "12,00 €",
+      "image": "https://beerrepublic.es/3329-home_default/gorra-duvel.jpg"
+    },
+    {
+      "name": "Gorro Stone lana",
+      "price": "7,80 €",
+      "image": "https://beerrepublic.es/2083-home_default/gorro-stone-lana.jpg"
+    },
+    {
+      "name": "Alfombrilla de goma Budweiser",
+      "price": "10,00 €",
+      "image": "https://beerrepublic.es/1527-home_default/alfombrilla-de-goma-budweiser-.jpg"
+    },
+    {
+      "name": "Gorro La Chouffe con cascabel",
+      "price": "8,00 €",
+      "image": "https://beerrepublic.es/1534-home_default/gorro-la-chouffe-con-cascabel.jpg"
+    },
+    {
+      "name": "Copa Leffe 33cl",
+      "price": "3,00 €",
+      "image": "https://beerrepublic.es/122-home_default/copa-leffe.jpg"
+    },
+    {
+      "name": "Deya Tasting news Pack + 2 Vasos 0,25 de regalo",
+      "price": "42,21 €",
+      "image": "https://beerrepublic.es/3812-home_default/deya-tasting-news-pack-2-vasos-25cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Trappistes Rochefort",
+      "price": "18,72 €",
+      "image": "https://beerrepublic.es/3250-home_default/pack-rochefort.jpg"
+    },
+    {
+      "name": "Pack Chimay Trilogie 33cl",
+      "price": "13,29 €",
+      "image": "https://beerrepublic.es/3213-home_default/chimay-trilologie-33cl.jpg"
+    },
+    {
+      "name": "Pack Thornbridge Jaipur & Green Mountain 33cl + Copa de regalo",
+      "price": "17,85 €",
+      "image": "https://beerrepublic.es/3746-home_default/pack-thornbridge-jaipur-y-green-mountain-33cl-vaso-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Thornbridge + Vaso de regalo y posavasos",
+      "price": "23,60 €",
+      "image": "https://beerrepublic.es/3749-home_default/pack-thornbridge-vaso-de-regalo-y-posavasos.jpg"
+    },
+    {
+      "name": "Pack 6 Thornbridge Jaipur 33cl + Copa de regalo",
+      "price": "17,46 €",
+      "image": "https://beerrepublic.es/3748-home_default/pack-6-thornbridge-jaipur-33cl-vaso-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack Krombacher Pils Caja 24x33cl + Gorra y Bolsa de playa de regalo",
+      "price": "23,56 €",
+      "image": "https://beerrepublic.es/3952-home_default/pack-krombacher-pils-caja-24x33cl-gorra-y-bolsa-de-playa-de-regalo.jpg"
+    },
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Weihenstephan Hefeweissbier Caja 20x50cl + Vaso trigo",
+      "price": "39,50 €",
+      "image": "https://beerrepublic.es/3968-home_default/pack-weihenstephan-hefeweissbier-caja-20x50cl-vaso-trigo.jpg"
+    },
+    {
+      "name": "Pack Weihenstephan Pils Caja 24x33cl + Copa de regalo",
+      "price": "34,76 €",
+      "image": "https://beerrepublic.es/3969-home_default/pack-weihenstephan-pils-caja-24x33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Vaso Franziskaner 50cl",
+      "price": "3,15 €",
+      "image": "https://beerrepublic.es/111-home_default/vaso-franziskaner-05l.jpg"
+    },
+    {
+      "name": "Pack Basqueland Santa Clara 33cl + Vaso de regalo",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3951-home_default/pack-basqueland-santa-clara-33cl-vaso-de-regalo.jpg"
+    },
+    {
+      "name": "Camiseta Cuvee Des Trolls Negra",
+      "price": "17,50 €",
+      "image": "https://beerrepublic.es/3284-home_default/camiseta-cuvee-des-trolls-negra.jpg"
+    },
+    {
+      "name": "Camiseta Chimay Azul Marino",
+      "price": "16,50 €",
+      "image": "https://beerrepublic.es/3283-home_default/camiseta-chimay.jpg"
+    },
+    {
+      "name": "Camiseta Krombacher Blanca",
+      "price": "14,50 €",
+      "image": "https://beerrepublic.es/3288-home_default/camiseta-krombacher-blanca.jpg"
+    },
+    {
+      "name": "Camiseta O'hara's Negra",
+      "price": "17,50 €",
+      "image": "https://beerrepublic.es/3289-home_default/camiseta-o-hara-s-negra.jpg"
+    },
+    {
+      "name": "Camiseta La Calavera",
+      "price": "15,00 €",
+      "image": "https://beerrepublic.es/1915-home_default/camiseta-la-calavera.jpg"
+    },
+    {
+      "name": "Camiseta Stone Brewing azul",
+      "price": "15,50 €",
+      "image": "https://beerrepublic.es/3539-home_default/camiseta-stone-brewing-azul.jpg"
+    },
+    {
+      "name": "Camiseta Stone Brewing verde \"25 Aniversario\"",
+      "price": "15,50 €",
+      "image": "https://beerrepublic.es/3541-home_default/camiseta-stone-brewing-verde-25-aniversario.jpg"
+    },
+    {
+      "name": "Camiseta Stone Negra Hombre \"Craft Beer Here\"",
+      "price": "19,50 €",
+      "image": "https://beerrepublic.es/3291-home_default/camiseta-stone-negra-hombre-craft-beer-here.jpg"
+    }
+  ],
+  "packs": [
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Basqueland Imparable Caja 24x33cl Botella",
+      "price": "66,96 €",
+      "image": "https://beerrepublic.es/2403-home_default/basqueland-imparable-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Basqueland Imparable Caja 16x44cl Lata",
+      "price": "58,40 €",
+      "image": "https://beerrepublic.es/2658-home_default/basqueland-imparable-caja-16x44cl-lata.jpg"
+    },
+    {
+      "name": "Basqueland Imparable Caja 24x33cl Lata",
+      "price": "66,96 €",
+      "image": "https://beerrepublic.es/2399-home_default/basqueland-imparable-caja-24x33cl-lata.jpg"
+    },
+    {
+      "name": "Chimay Première 75cl en tubo metálico",
+      "price": "8,99 €",
+      "image": "https://beerrepublic.es/3129-home_default/chimay-premiere-75cl-en-tubo-metalico.jpg"
+    },
+    {
+      "name": "Chimay Première 75cl en tubo metálico y con copa",
+      "price": "12,99 €",
+      "image": "https://beerrepublic.es/3127-home_default/chimay-premiere-75cl-en-tubo-metalico-y-con-copa.jpg"
+    },
+    {
+      "name": "Chimay Grande Réserve 75cl en tubo metálico",
+      "price": "9,99 €",
+      "image": "https://beerrepublic.es/3135-home_default/chimay-grande-reserve-75cl-en-tubo-metalico.jpg"
+    },
+    {
+      "name": "Chimay Grande Réserve 75cl en tubo metálico y con copa",
+      "price": "14,99 €",
+      "image": "https://beerrepublic.es/3125-home_default/chimay-grande-reserve-75cl-en-tubo-metalico-y-con-copa.jpg"
+    },
+    {
+      "name": "Deya Tasting news Pack + 2 Vasos 0,25 de regalo",
+      "price": "42,21 €",
+      "image": "https://beerrepublic.es/3812-home_default/deya-tasting-news-pack-2-vasos-25cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack BrewDog Ship Wreck + Camiseta regalo",
+      "price": "16,82 €",
+      "image": "https://beerrepublic.es/3448-home_default/pack-brewdog-ship-wreck.jpg"
+    },
+    {
+      "name": "Pack BrewDog Everyday Anarchy + Camiseta regalo",
+      "price": "20,90 €",
+      "image": "https://beerrepublic.es/3447-home_default/pack-brewdog-everyday-anarchy.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack Moore Core Range 44cl",
+      "price": "25,04 €",
+      "image": "https://beerrepublic.es/3787-home_default/pack-moore-core-range-44cl.jpg"
+    },
+    {
+      "name": "Pack De Garre caja 24x33cl + De Garre Cuvé Prestige 75cl de regalo",
+      "price": "68,86 €",
+      "image": "https://beerrepublic.es/3414-home_default/de-garre-pack-caja-24x33cl-de-garre-cuve-prestige-75cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Northern Monk Faith + Vaso pinta de regalo",
+      "price": "25,02 €",
+      "image": "https://beerrepublic.es/3904-home_default/pack-northern-monk-faith-vaso-pinta-de-regalo.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Budejovicky Budvar Caja 24x33cl Botella",
+      "price": "27,76 €",
+      "image": "https://beerrepublic.es/3303-home_default/budejovicky-budvar-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack Trappistes Rochefort",
+      "price": "18,72 €",
+      "image": "https://beerrepublic.es/3250-home_default/pack-rochefort.jpg"
+    },
+    {
+      "name": "Pack Chimay Trilogie 33cl",
+      "price": "13,29 €",
+      "image": "https://beerrepublic.es/3213-home_default/chimay-trilologie-33cl.jpg"
+    },
+    {
+      "name": "Weihenstephan Dunkel Caja 20x50cl",
+      "price": "38,00 €",
+      "image": "https://beerrepublic.es/2957-home_default/weihenstephan-dunkel-caja-20x50cl.jpg"
+    },
+    {
+      "name": "Pack iniciación Cervezas",
+      "price": "13,83 €",
+      "image": "https://beerrepublic.es/3086-home_default/pack-iniciacion-origins.jpg"
+    },
+    {
+      "name": "Weihenstephan Hefeweissbier Caja 20x50cl",
+      "price": "39,50 €",
+      "image": "https://beerrepublic.es/2683-home_default/weihenstephan-hefeweissbier-caja-20x50cl.jpg"
+    },
+    {
+      "name": "Pack Northern Monk Faith Series + Vaso pinta de regalo",
+      "price": "24,56 €",
+      "image": "https://beerrepublic.es/3902-home_default/pack-northern-monk-faith-series-vaso-pinta-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Thornbridge Jaipur & Green Mountain 33cl + Copa de regalo",
+      "price": "17,85 €",
+      "image": "https://beerrepublic.es/3746-home_default/pack-thornbridge-jaipur-y-green-mountain-33cl-vaso-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Thornbridge + Vaso de regalo y posavasos",
+      "price": "23,60 €",
+      "image": "https://beerrepublic.es/3749-home_default/pack-thornbridge-vaso-de-regalo-y-posavasos.jpg"
+    },
+    {
+      "name": "Pack 6 Thornbridge Jaipur 33cl + Copa de regalo",
+      "price": "17,46 €",
+      "image": "https://beerrepublic.es/3748-home_default/pack-6-thornbridge-jaipur-33cl-vaso-de-regalo.jpg"
+    },
+    {
+      "name": "Brewdog Wingman Caja 12x33cl Botella",
+      "price": "23,71 €",
+      "image": "https://beerrepublic.es/3497-home_default/brewdog-wingman-caja-12x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack Krombacher Pils Caja 24x33cl + Gorra y Bolsa de playa de regalo",
+      "price": "23,56 €",
+      "image": "https://beerrepublic.es/3952-home_default/pack-krombacher-pils-caja-24x33cl-gorra-y-bolsa-de-playa-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Weihenstephan Hefeweissbier Caja 20x50cl + Vaso trigo",
+      "price": "39,50 €",
+      "image": "https://beerrepublic.es/3968-home_default/pack-weihenstephan-hefeweissbier-caja-20x50cl-vaso-trigo.jpg"
+    },
+    {
+      "name": "Pack Weihenstephan Pils Caja 24x33cl + Copa de regalo",
+      "price": "34,76 €",
+      "image": "https://beerrepublic.es/3969-home_default/pack-weihenstephan-pils-caja-24x33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Santa Clara 33cl + Vaso de regalo",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3951-home_default/pack-basqueland-santa-clara-33cl-vaso-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Pink Flamingo + Copa de regalo",
+      "price": "15,42 €",
+      "image": "https://beerrepublic.es/3883-home_default/pack-pink-flamingo-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Pack St. Bernardus: 4 botellas + Copa",
+      "price": "16,29 €",
+      "image": "https://beerrepublic.es/2993-home_default/pack-st-bernardus-4-botellas-copa.jpg"
+    },
+    {
+      "name": "Cannabis Club",
+      "price": "2,61 €",
+      "image": "https://beerrepublic.es/3981-home_default/cannabis-club-33cl.jpg"
+    },
+    {
+      "name": "Garage Needles",
+      "price": "4,86 €",
+      "image": "https://beerrepublic.es/3978-home_default/garage-needles.jpg"
+    },
+    {
+      "name": "Garage Crowns",
+      "price": "5,45 €",
+      "image": "https://beerrepublic.es/3975-home_default/garage-crowns.jpg"
+    },
+    {
+      "name": "Espiga Ondine",
+      "price": "5,06 €",
+      "image": "https://beerrepublic.es/3972-home_default/espiga-ondine.jpg"
+    },
+    {
+      "name": "Basqueland Action Figure",
+      "price": "5,38 €",
+      "image": "https://beerrepublic.es/3971-home_default/basqueland-action-figure.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack Basqueland Hero Radler 33cl + Copa de regalo",
+      "price": "16,44 €",
+      "image": "https://beerrepublic.es/3943-home_default/pack-basqueland-hero-radler-33cl-copa-de-regalo.jpg"
+    },
+    {
+      "name": "Basqueland Santa Clara Caja 24x33cl Botella",
+      "price": "47,76 €",
+      "image": "https://beerrepublic.es/3301-home_default/basqueland-santa-clara-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Kellerbier 1516 Caja 20x50cl Botella",
+      "price": "38,95 €",
+      "image": "https://beerrepublic.es/3318-home_default/weihenstephan-kellerbier-1516-caja-20x50cl-botella.jpg"
+    },
+    {
+      "name": "Pack HB Helles Lager + Jarra 50cl de regalo",
+      "price": "37,62 €",
+      "image": "https://beerrepublic.es/3945-home_default/pack-hb-helles-lager-jarra-50cl-de-regalo.jpg"
+    },
+    {
+      "name": "Pack HB Original + vaso de regalo",
+      "price": "32,75 €",
+      "image": "https://beerrepublic.es/3950-home_default/hb-original-caja-24x33cl-botella.jpg"
+    },
+    {
+      "name": "Weihenstephan Vitus 50cl",
+      "price": "2,41 €",
+      "image": "https://beerrepublic.es/3147-home_default/weihenstephan-vitus-50cl.jpg"
+    },
+    {
+      "name": "Quilmes 33cl",
+      "price": "0,93 €",
+      "image": "https://beerrepublic.es/3461-home_default/quilmes-33cl.jpg"
+    },
+    {
+      "name": "Almogàver Classica 33cl",
+      "price": "2,67 €",
+      "image": "https://beerrepublic.es/3581-home_default/almogaver-classica.jpg"
+    },
+    {
+      "name": "Almogàver Drake 33cl",
+      "price": "3,15 €",
+      "image": "https://beerrepublic.es/2883-home_default/almogaver-drake.jpg"
+    },
+    {
+      "name": "Almogàver Pau & Love 33cl",
+      "price": "2,74 €",
+      "image": "https://beerrepublic.es/3645-home_default/almogaver-pau-love.jpg"
+    },
+    {
+      "name": "Almogàver Vicious IPA 33cl",
+      "price": "2,99 €",
+      "image": "https://beerrepublic.es/3580-home_default/almogaver-vicious.jpg"
+    },
+    {
+      "name": "Franziskaner Weissbier 50cl",
+      "price": "1,87 €",
+      "image": "https://beerrepublic.es/3538-home_default/franziskaner-weissbier.jpg"
+    },
+    {
+      "name": "Krombacher Pils 33cl",
+      "price": "1,19 €",
+      "image": "https://beerrepublic.es/3871-home_default/krombacher-pils-33cl.jpg"
+    },
+    {
+      "name": "Krombacher 0,0 33cl",
+      "price": "1,20 €",
+      "image": "https://beerrepublic.es/3492-home_default/krombacher-sin-alcohol-33cl.jpg"
+    },
+    {
+      "name": "Weihenstephan Hefeweissbier 50cl",
+      "price": "2,03 €",
+      "image": "https://beerrepublic.es/2679-home_default/weihenstephan-hefeweissbier-50cl.jpg"
+    },
+    {
+      "name": "Weihenstephan Vitus 50cl",
+      "price": "2,41 €",
+      "image": "https://beerrepublic.es/3147-home_default/weihenstephan-vitus-50cl.jpg"
+    },
+    {
+      "name": "Quilmes 33cl",
+      "price": "0,93 €",
+      "image": "https://beerrepublic.es/3461-home_default/quilmes-33cl.jpg"
+    },
+    {
+      "name": "Almogàver Classica 33cl",
+      "price": "2,67 €",
+      "image": "https://beerrepublic.es/3581-home_default/almogaver-classica.jpg"
+    },
+    {
+      "name": "Almogàver Drake 33cl",
+      "price": "3,15 €",
+      "image": "https://beerrepublic.es/2883-home_default/almogaver-drake.jpg"
+    }
+  ]
+}
